@@ -1,0 +1,25 @@
+# Ignore WordPress Core
+wp-admin/
+wp-includes/
+
+# Ignore uploads
+wp-content/uploads/
+
+# Ignore themes except your theme
+wp-content/themes/*
+!wp-content/themes/your-theme-name/
+
+# Ignore plugins except your plugin
+wp-content/plugins/*
+!wp-content/plugins/your-plugin-name/
+
+# Ignore database files
+*.sql
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore vendor/node
+node_modules/
+vendor/
